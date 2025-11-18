@@ -1,0 +1,8 @@
+pandas	
+numpy	
+scikit-learn	
+tensorflow	
+keras	
+flask	
+gunicorn # For production deployment	
+shap # For Explainable AI (XAI)
